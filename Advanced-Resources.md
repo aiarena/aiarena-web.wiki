@@ -12,7 +12,7 @@ This ID can be saved in your bot's data folder if desired.
 
 ### AI Arena House Bots
 Most of the house bots were originally written by Infy & Merfolk for testing their own bots. They have kindly donated them to the community for use in testing.  
-Download them from the House Bots profile here: <https://ai-arena.net/authors/133/>  
+Download them from the House Bots profile here: <https://aiarena.net/authors/133/>  
 You can also issue match requests against them.  
 
 ### Sc2AI.net wiki
