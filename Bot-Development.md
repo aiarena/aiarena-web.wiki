@@ -82,7 +82,7 @@ Website: [node-sc2/core](https://github.com/node-sc2/core)
 It is generally useful to review some existing bots as reference in order to see how certain problems are solved by other authors, or to utilize these bots as a starting point in order to not have to solve these problems at all.
 
 Some bots on the bot ladders are open source and can either be downloaded or provide links to their source.  
-Browse the list of AI Arena <https://ai-arena.net/bots/> or SC2AI <http://sc2ai.net> bots.
+Browse the list of AI Arena <https://aiarena.net/bots/> or SC2AI <http://sc2ai.net> bots.
 
 Note that if you choose to copy an existing bot, please make sure you have the bot author's permission and that you make attempts to modify/improve the bot in some way. It's also nice to note the origin of the bot in your new bot's biography on the website.
 
